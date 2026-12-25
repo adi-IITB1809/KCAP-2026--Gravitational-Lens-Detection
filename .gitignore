@@ -1,0 +1,5 @@
+# big files, do not push
+data/
+*.npz
+*.pt
+.ipynb_checkpoints/
